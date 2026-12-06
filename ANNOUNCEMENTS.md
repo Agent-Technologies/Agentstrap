@@ -24,13 +24,7 @@ Email ByteBendy@proton.me for a feature request.
 
 
 # 12/5/2026:
+HI EVERYONEEEE! 
 
-Linux Report
-
-Hi Everyoneee!
-
-We will NOT be releasing the Agentstrap Linux version today. This may take weeks to days, or even months of work. We have a LOT of features in Agentstrap, and it took a lot of time to test those features in the windows version. Some features in Agentstrap will not be coming to Linux. Thank you!
-
-ByteBendy
-
-Email ByteBendy@proton.me for a feature request.
+WE WILL BE RELEASING AGENTSTRAP TODAYYYY!!! 
+It didn't take as much time as we thought, we rebuilt the UI/UX/GUI, made it cleaner on the linux build, and we did remove some features, and all features are experimental. We are testing features from windows, we just needed to remove some features so we can release this fast. Thank youu!
