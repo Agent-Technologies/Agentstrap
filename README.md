@@ -87,7 +87,8 @@ A: No. The source code here is publicly available, and it would be difficult to 
 
 Q: Can using this get me banned?
 
-A: No, it shouldn't. Agentstrap doesn't interact with the Roblox client in the same way that exploits do. It changes how Roblox is launched and what gets copied into the installation folder, not the client itself.
+A: No, it shouldn't. Agentstrap doesn't interact with the Roblox client in the same way that exploits do. It changes how Roblox is launched and what gets copied into the installation folder, not the client itself. 
+A2: Agentstrap on Linux MAY get you banned, but that is not Agentstrap running Roblox, its sober. Roblox has noted in their Developer forum that their Anti-Cheat may detect Sober as a Client Modification. Sober is Not endorsed and is unofficial. Though Sober is NOT Against Roblox ToS. Though Roblox can change their stance at anytime, so in ToS updates, I recommend reading that, and occasionally check Roblox Dev Forums.
 
 Q: Does Agentstrap send my data anywhere?
 
