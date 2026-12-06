@@ -1,5 +1,5 @@
 **What OS does it run on?**
-Windows only.
+Windows & Most Linux Distros
 
 **Is this just Bloxstrap?**
 It's a fork. Does everything Bloxstrap did (Bloxstrap dev has ended).
