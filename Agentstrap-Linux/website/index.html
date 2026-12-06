@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111713">
+  <meta name="description" content="Agentstrap Linux is a community-built Roblox experience library and launcher for Linux desktops.">
+  <title>Agentstrap Linux — Roblox, at home on Linux</title>
+  <link rel="icon" type="image/png" href="/assets/agentstrap.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Agentstrap Linux home">
+      <img src="/assets/agentstrap.png" alt="" width="38" height="38">
+      <span>Agentstrap<span class="brand-linux"> Linux</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a class="nav-github" href="https://github.com/Agent-Technologies/Agentstrap/releases" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero page-width">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> LINUX PRE-ALPHA <span class="eyebrow-version">V0.1.0</span></div>
+        <h1>Your Roblox library.<br><span>At home on Linux.</span></h1>
+        <p class="lede">Keep your favorite experiences close, roll something new, and launch Player with Sober or Studio with Vinegar.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#install">Get Agentstrap <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="https://github.com/Agent-Technologies/Agentstrap" rel="noreferrer">Explore the project <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="compat-note">For 64-bit Linux · KDE Plasma and GNOME · Sober and Vinegar installed separately</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="app-tile"><img src="/assets/agentstrap.png" alt=""><span class="tile-dot"></span></div>
+        <div class="float-card float-player"><span class="mini-icon">▶</span><span><b>Player</b><small>Sober runtime</small></span><i></i></div>
+        <div class="float-card float-studio"><span class="mini-icon studio-icon">▦</span><span><b>Studio</b><small>Vinegar runtime</small></span><i></i></div>
+        <div class="float-card float-library"><span class="library-mark">✦</span><span><b>Your library</b><small>Saved on this device</small></span></div>
+      </div>
+    </section>
+
+    <section class="release-strip page-width" aria-label="Release information">
+      <div><span class="strip-label">CURRENT RELEASE</span><strong>V0.1.0 <span>· Pre-Alpha</span></strong></div>
+      <div><span class="strip-label">PLAYER</span><strong>Sober</strong></div>
+      <div><span class="strip-label">STUDIO</span><strong>Vinegar</strong></div>
+      <a href="https://github.com/Agent-Technologies/Agentstrap/releases" rel="noreferrer">Release notes <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section id="features" class="features page-width">
+      <div class="section-heading">
+        <div class="eyebrow">MADE FOR YOUR DESKTOP</div>
+        <h2>A familiar home for your games.</h2>
+        <p>Keep the things you use together, with Linux runtimes doing the heavy lifting.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large">
+          <div class="feature-symbol symbol-library">▤</div>
+          <h3>Your experience library</h3>
+          <p>Save places, favorite the ones you love, and launch them through Sober from one local collection.</p>
+          <div class="feature-foot"><span class="tiny-dot"></span> Stored on your device</div>
+        </article>
+        <article class="feature-card">
+          <div class="feature-symbol symbol-roulette">⟳</div>
+          <h3>Game Roulette</h3>
+          <p>Let your saved library pick what you play next.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-symbol symbol-tools">✳</div>
+          <h3>Built for Linux</h3>
+          <p>Avalonia desktop UI, XDG-friendly files, and dark or light themes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="runtime-band">
+      <div class="page-width runtime-inner">
+        <div>
+          <div class="eyebrow">YOUR RUNTIMES, YOUR CHOICE</div>
+          <h2>Player and Studio,<br>the Linux way.</h2>
+          <p>Agentstrap hands Player launches to Sober and Studio launches to Vinegar. Install and set up those runtimes separately.</p>
+        </div>
+        <div class="runtime-cards">
+          <article><span class="runtime-glyph">▶</span><div><strong>Roblox Player</strong><small>Sober · Flatpak</small></div><span class="runtime-arrow">↗</span></article>
+          <article><span class="runtime-glyph runtime-glyph-studio">▦</span><div><strong>Roblox Studio</strong><small>Vinegar · Flatpak</small></div><span class="runtime-arrow">↗</span></article>
+          <p class="runtime-footnote">A Windows Roblox install is separate. Complete any first-run setup inside Sober or Vinegar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="install-section page-width">
+      <div class="install-copy">
+        <div class="eyebrow">A QUICK START</div>
+        <h2>One command.<br>Your Linux desktop.</h2>
+        <p>The installer checks the release checksum and installs Agentstrap for your user. It does not need administrator access.</p>
+        <div class="install-requirements"><span>64-bit Linux</span><span>curl</span><span>Python 3</span></div>
+      </div>
+      <div class="terminal-card">
+        <div class="terminal-top"><span class="terminal-lights"><i></i><i></i><i></i></span><span>Terminal</span><span class="terminal-linux">LINUX</span></div>
+        <div class="command-wrap"><span class="prompt">$</span><code id="install-command">curl -fsSL https://agentstrap-linux.pages.dev/install | bash</code><button id="copy-command" type="button" aria-label="Copy install command">Copy</button></div>
+        <p class="terminal-note"><span class="tiny-dot"></span> The Linux release archive must be published on GitHub before this command can install.</p>
+        <a class="release-link" href="https://github.com/Agent-Technologies/Agentstrap/releases" rel="noreferrer">Browse GitHub releases <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="windows-note page-width">
+      <div class="windows-mark" aria-hidden="true">▦</div>
+      <div><strong>Looking for Windows?</strong><p>The Windows edition is still available as its existing GitHub executable.</p></div>
+      <a href="https://github.com/Agent-Technologies/Agentstrap/releases/latest/download/Agentstrap.exe" rel="noreferrer">Download Agentstrap.exe <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer page-width">
+    <a class="brand footer-brand" href="#top"><img src="/assets/agentstrap.png" alt="" width="30" height="30"><span>Agentstrap Linux</span></a>
+    <p>Independent community project. Not affiliated with Roblox, Sober, or Vinegar.</p>
+    <span>V0.1.0 · Pre-Alpha</span>
+  </footer>
+  <script src="/site.js" defer></script>
+</body>
+</html>

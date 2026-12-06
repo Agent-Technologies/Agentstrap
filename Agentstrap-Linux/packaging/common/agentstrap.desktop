@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Agentstrap Linux
+Comment=Agentstrap Linux Pre-Alpha · Roblox experience library and launcher
+Exec=agentstrap
+TryExec=agentstrap
+Icon=agentstrap-linux
+Terminal=false
+Categories=Game;
+StartupNotify=true

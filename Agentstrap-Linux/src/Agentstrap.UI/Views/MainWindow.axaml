@@ -1,0 +1,91 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Agentstrap.UI.Views.MainWindow"
+        Title="Agentstrap" Width="1180" Height="740" MinWidth="1020" MinHeight="620"
+        Background="#171B18" SystemDecorations="Full">
+  <Grid RowDefinitions="*,Auto" ColumnDefinitions="248,*">
+    <Border x:Name="Sidebar" Grid.Row="0" Grid.Column="0" Grid.RowSpan="2" Background="#1B201C"
+            BorderBrush="#2B332D" BorderThickness="0,0,1,0" Padding="10">
+      <DockPanel LastChildFill="True">
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="11" Margin="8,8,6,17">
+          <Border Width="40" Height="40" CornerRadius="12" Background="#255D39" ClipToBounds="True">
+            <Image Source="avares://Agentstrap.UI/Assets/agentstrap.png" Stretch="Uniform" />
+          </Border>
+          <StackPanel VerticalAlignment="Center" Spacing="2">
+            <TextBlock Text="AGENTSTRAP" FontSize="13" FontWeight="SemiBold" Foreground="#78C791" />
+            <TextBlock Text="Your Roblox, Your Customization" FontSize="10" Foreground="#9DA89F" />
+          </StackPanel>
+        </StackPanel>
+        <Border x:Name="CompatibilityCard" DockPanel.Dock="Bottom" Background="#202720" BorderBrush="#2B372E"
+                BorderThickness="1" CornerRadius="14" Padding="12" Margin="2,10,2,2">
+          <StackPanel Spacing="5">
+            <TextBlock Text="LINUX RUNTIMES" FontSize="10" FontWeight="Bold" Foreground="#78C791" />
+            <TextBlock x:Name="RuntimeSummary" Text="Player: checking · Studio: checking" TextWrapping="Wrap" FontSize="11" Foreground="#B6C2B8" />
+          </StackPanel>
+        </Border>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+          <StackPanel x:Name="NavigationList" Spacing="3">
+            <Button x:Name="Nav_dashboard" Classes="nav" Tag="dashboard" Click="Navigation_Click" Content="Home" />
+            <Button x:Name="Group_discover" Classes="navGroup" Tag="DiscoverPanel|PLAY &amp; DISCOVER" Content="PLAY &amp; DISCOVER  ⌃" Click="ToggleGroup_Click" />
+            <StackPanel x:Name="DiscoverPanel" Spacing="3" IsVisible="True">
+                <Button x:Name="Nav_roulette" Classes="nav" Tag="roulette" Click="Navigation_Click" Content="Game Roulette" />
+                <Button x:Name="Nav_experiences" Classes="nav" Tag="experiences" Click="Navigation_Click" Content="Experience Records" />
+                <Button x:Name="Nav_notifications" Classes="nav" Tag="notifications" Click="Navigation_Click" Content="Notification Center" />
+                <Button x:Name="Nav_analytics" Classes="nav" Tag="analytics" Click="Navigation_Click" Content="Roblox Analytics" />
+                <Button x:Name="Nav_sidequest" Classes="nav" Tag="sidequest" Click="Navigation_Click" Content="Sidequest Generator" />
+            </StackPanel>
+            <Button x:Name="Group_customize" Classes="navGroup" Tag="CustomizePanel|CUSTOMIZE" Content="CUSTOMIZE  ⌄" Click="ToggleGroup_Click" />
+            <StackPanel x:Name="CustomizePanel" Spacing="3" IsVisible="False">
+                <Button x:Name="Nav_integrations" Classes="nav" Tag="integrations" Click="Navigation_Click" Content="Integrations" />
+                <Button x:Name="Nav_bootstrapper" Classes="nav" Tag="bootstrapper" Click="Navigation_Click" Content="Behaviour" />
+                <Button x:Name="Nav_mods" Classes="nav" Tag="mods" Click="Navigation_Click" Content="Mods" />
+                <Button x:Name="Nav_fastflags" Classes="nav" Tag="fastflags" Click="Navigation_Click" Content="Fast Flags" />
+                <Button x:Name="Nav_qol" Classes="nav" Tag="qol" Click="Navigation_Click" Content="Quality of Life" />
+                <Button x:Name="Nav_extensions" Classes="nav" Tag="extensions" Click="Navigation_Click" Content="Extensions" />
+                <Button x:Name="Nav_globalsettings" Classes="nav" Tag="globalsettings" Click="Navigation_Click" Content="Global Settings" />
+                <Button x:Name="Nav_appearance" Classes="nav" Tag="appearance" Click="Navigation_Click" Content="Appearance" />
+            </StackPanel>
+            <Button x:Name="Group_tools" Classes="navGroup" Tag="ToolsPanel|TOOLS" Content="TOOLS  ⌄" Click="ToggleGroup_Click" />
+            <StackPanel x:Name="ToolsPanel" Spacing="3" IsVisible="False">
+                <Button x:Name="Nav_shortcuts" Classes="nav" Tag="shortcuts" Click="Navigation_Click" Content="Shortcuts" />
+                <Button x:Name="Nav_updates" Classes="nav" Tag="updates" Click="Navigation_Click" Content="Updates" />
+                <Button x:Name="Nav_diagnostics" Classes="nav" Tag="diagnostics" Click="Navigation_Click" Content="Diagnostics" />
+                <Button x:Name="Nav_deployment" Classes="nav" Tag="deployment" Click="Navigation_Click" Content="Deployment" />
+                <Button x:Name="Nav_advanced" Classes="nav" Tag="advanced" Click="Navigation_Click" Content="Advanced" />
+            </StackPanel>
+            <Button x:Name="Group_agentstrap" Classes="navGroup" Tag="AgentstrapPanel|AGENTSTRAP" Content="AGENTSTRAP  ⌄" Click="ToggleGroup_Click" />
+            <StackPanel x:Name="AgentstrapPanel" Spacing="3" IsVisible="False">
+                <Button x:Name="Nav_install" Classes="nav" Tag="install" Click="Navigation_Click" Content="Install" />
+                <Button x:Name="Nav_settings" Classes="nav" Tag="settings" Click="Navigation_Click" Content="Agentstrap Settings" />
+                <Button x:Name="Nav_profiles" Classes="nav" Tag="profiles" Click="Navigation_Click" Content="Profiles" />
+                <Button x:Name="Nav_accounts" Classes="nav" Tag="accounts" Click="Navigation_Click" Content="Accounts" />
+                <Button x:Name="Nav_about" Classes="nav" Tag="about" Click="Navigation_Click" Content="About" Margin="0,0,0,8" />
+            </StackPanel>
+          </StackPanel>
+        </ScrollViewer>
+      </DockPanel>
+    </Border>
+
+    <Grid Grid.Row="0" Grid.Column="1" RowDefinitions="Auto,*" Margin="18,12,18,8">
+      <Border x:Name="Header" Grid.Row="0" BorderBrush="#2B332D" BorderThickness="0,0,0,1" Padding="8,8,10,15">
+        <TextBlock x:Name="PageTitle" Text="Home" FontSize="23" FontWeight="SemiBold" />
+      </Border>
+      <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+        <StackPanel x:Name="ContentPanel" Margin="8,20,8,16" Spacing="12" />
+      </ScrollViewer>
+    </Grid>
+
+    <Border x:Name="FooterBar" Grid.Row="1" Grid.Column="1" BorderBrush="#2B332D" BorderThickness="0,1,0,0" Padding="14,9" Background="#171B18">
+      <Grid ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto,Auto,Auto">
+        <ToggleSwitch x:Name="TestModeSwitch" Grid.Column="0" OnContent="Test mode" OffContent="Test mode" VerticalAlignment="Center" IsEnabled="False" />
+        <TextBlock Grid.Column="1" x:Name="VersionText" Text="V0.1.0 · Pre-Alpha" VerticalAlignment="Center" Margin="14,0,0,0" FontSize="12" Foreground="#9DA89F" />
+        <TextBlock Grid.Column="2" Text="{Binding Status}" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="12,0,12,0" FontSize="11" Foreground="#9DA89F" TextTrimming="CharacterEllipsis" />
+        <Button Grid.Column="3" Content="AI" Classes="footer" IsEnabled="False" Margin="4,0" />
+        <Button Grid.Column="4" Content="Launch Player" Classes="footer primary" Click="LaunchPlayer_Click" Margin="4,0" />
+        <Button Grid.Column="5" Content="Launch Studio" Classes="footer" Click="LaunchStudio_Click" Margin="4,0" />
+        <Button Grid.Column="6" Content="Save" Classes="footer" Click="Save_Click" Margin="4,0" />
+        <Button Grid.Column="7" Content="Close" Classes="footer" Click="Close_Click" Margin="4,0" />
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

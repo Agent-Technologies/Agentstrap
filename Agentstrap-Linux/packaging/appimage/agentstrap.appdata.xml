@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.agenttechnologies.Agentstrap</id>
+  <name>Agentstrap Linux</name>
+  <summary>Roblox experience library and launcher for Linux</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <launchable type="desktop-id">com.agenttechnologies.Agentstrap.desktop</launchable>
+  <url type="homepage">https://github.com/Agent-Technologies/Agentstrap</url>
+  <developer id="com.agenttechnologies">
+    <name>Agent-Technologies</name>
+  </developer>
+  <description>
+    <p>Agentstrap Linux manages a local Roblox experience library and launches Player through Sober and Studio through Vinegar.</p>
+  </description>
+  <releases>
+    <release version="0.1.0" date="2026-12-05"/>
+  </releases>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">none</content_attribute>
+  </content_rating>
+</component>
