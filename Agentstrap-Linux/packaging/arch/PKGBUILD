@@ -1,0 +1,18 @@
+pkgname=agentstrap
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Roblox experience and customization manager'
+arch=('x86_64')
+url='https://github.com/Agent-Technologies/Agentstrap'
+license=('MIT')
+depends=('glibc' 'libx11' 'libice' 'libsm' 'fontconfig' 'freetype2' 'mesa')
+source=('agentstrap.desktop' 'agentstrap.png' 'LICENSE')
+sha256sums=('SKIP' 'SKIP' 'SKIP')
+package() {
+  install -d "$pkgdir/usr/lib/agentstrap" "$pkgdir/usr/bin" "$pkgdir/usr/share/applications" "$pkgdir/usr/share/icons/hicolor/256x256/apps" "$pkgdir/usr/share/licenses/agentstrap"
+  cp -a "$startdir/publish/." "$pkgdir/usr/lib/agentstrap/"
+  ln -s /usr/lib/agentstrap/Agentstrap "$pkgdir/usr/bin/agentstrap"
+  install -Dm644 "$srcdir/agentstrap.desktop" "$pkgdir/usr/share/applications/agentstrap.desktop"
+  install -Dm644 "$srcdir/agentstrap.png" "$pkgdir/usr/share/icons/hicolor/256x256/apps/agentstrap-linux.png"
+  install -Dm644 "$srcdir/LICENSE" "$pkgdir/usr/share/licenses/agentstrap/LICENSE"
+}

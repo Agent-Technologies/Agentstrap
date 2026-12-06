@@ -1,0 +1,34 @@
+name: agentstrap-linux
+base: core24
+version: '0.1.0'
+summary: Agentstrap Roblox experience library and launcher
+description: |
+  Agentstrap Linux is a desktop companion for a local Roblox experience library.
+  Player and Studio launch through separately installed Sober and Vinegar Flatpaks.
+grade: devel
+confinement: strict
+license: MIT
+platforms:
+  amd64:
+parts:
+  agentstrap:
+    plugin: dump
+    source: stage
+    organize:
+      Agentstrap: bin/Agentstrap
+      libSkiaSharp.so: bin/libSkiaSharp.so
+      libHarfBuzzSharp.so: bin/libHarfBuzzSharp.so
+      agentstrap.desktop: meta/gui/agentstrap.desktop
+      agentstrap.png: meta/gui/agentstrap-linux.png
+apps:
+  agentstrap-linux:
+    command: bin/Agentstrap
+    desktop: meta/gui/agentstrap.desktop
+    plugs:
+      - desktop
+      - desktop-legacy
+      - home
+      - network
+      - opengl
+      - wayland
+      - x11
