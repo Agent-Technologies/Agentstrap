@@ -15,4 +15,4 @@ When Version 3.x.x comes out, we will drop support for 1.x.x.
 To report a Vulnerability, please do NOT send it in issues, as that will allow people to find the vulnerability faster.
 Instead, report it to:
 
-agenstrap@proton.me
+ByteBendy@proton.me
