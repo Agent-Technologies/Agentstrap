@@ -8,6 +8,10 @@
 > claiming to be us is not owned by us.
 
 
+
+>[!NOTE]
+>Agentstrap on windows will no longer be supported. Only linux.
+
 <div align="center">
 
 # Agentstrap
